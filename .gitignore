@@ -1,3 +1,4 @@
 node_modules\n.env\ndist
 config.bat
 node_modules
+.env*
